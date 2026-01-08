@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="signupvalidate.js"></script>
+</head>
+<body>
+    <form onsubmit="return validate()" action = "success.html" >
+        <label for="usrname">UserName : </label>
+        <input type="text" id="usrname" name="user_name" >
+        <br><!--void tag-->
+        <br>
+        
+        <label for="pass">Password : </label>
+        <input type="password" id="pass" name="password">
+        <br>
+        <br>
+        <label for="cnfpass">Confirm Password : </label>
+        <input type="password" id="cnfpass" name="confpassword">
+        <br>
+        <br>
+        <label >Gender : </label>
+        
+        <input type="radio" id="mgender" name="Gender" value="male">
+        <label for="mgender" >Male</label>
+        
+        <input type="radio" id="fgender" name="Gender" value="female">
+        <label for="fgender"  >Female</label>
+
+        <br>
+        <br>
+
+        <label for="mobile">Mobile Number : </label>
+        <input type="tel" id="mobile" name="mobile_no">
+        <br>
+        <br>
+        <label for="email">E-mail : </label>
+        <input type="email" id="email" name="e_mail">
+         <br>
+         <br>
+         <label for="dob">Enter DOB : </label>
+        <input type="date" id="dob" name="dateofbirth">
+         <br>
+         <br>
+         <label for="address">Enter Address : </label>
+         <br>
+        <textarea placeholder="enter your address" rows="10" cols="40" id="address"></textarea>
+         <br>
+         <br>
+         <label for="qualification">Select Qualification:</label>
+         <select name="Qualification" id="qualification">
+
+            <optgroup label="graduation">
+                <option value="">Select Degree</option>
+                <option value="B.tech">B.tech</option>
+                <option value="BCom">BCom</option>
+                <option value="BSC">BSC</option>
+                <option value="BCA">BCA</option>
+
+            </optgroup>
+         </select>
+         <br>
+         <br>
+
+         <label for="Skills">Choose Your Skills:</label>
+         <select name="Skills" id="Skills" multiple>
+
+            <optgroup label="Technical">
+                
+                <option value="B.tech">Python</option>
+                <option value="BCom">Java</option>
+                <option value="BSC">C</option>
+                <option value="BCA">C++</option>
+
+            </optgroup>
+         </select>
+         <br>
+         <br>
+
+          <label >Preffered Shift:</label>
+          <input type ="checkbox" name="shift" value="day" id="dayshift">
+          <label for="dayshift">Day Shift</label>
+          <input type ="checkbox" name="shift" value="night" id="nightshift">
+          <label for="dayshift">Night Shift</label>
+          <input type ="checkbox" name="shift" value="day/night" id="day/nightshift">
+          <label for="dayshift">Day/Night Shift</label>
+
+         <br>
+         <br>
+         <label for="resume">Upload Your Resume:</label>
+         <input type="file" id="resume" name="Resume">
+         <br>
+         <br>
+        
+
+        <!-- <button id="loginbt">Login</button> -->
+        <input type="submit" value="login">
+        <br>
+    </form>
+    
+    
+</body>
+</html>

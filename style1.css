@@ -1,0 +1,28 @@
+.body{
+    margin: 0;
+    height:75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+}
+.para{
+    margin:0;
+    font-size: medium;
+    background-color: brown; 
+    padding: 3px; 
+    color: white;
+}
+.Joy{
+    margin: 0cm;
+    font-size: medium;
+    background-position: 0;
+    border-radius: 10px;
+    max-height: 3vmax;
+    max-width: 7vmin;
+    padding: 7px;
+}
+.Joycee{
+    background-color: darkgray;
+    padding: 3px;
+}
